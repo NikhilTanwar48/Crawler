@@ -1,0 +1,18 @@
+# Job Market Radar Dependencies
+streamlit>=1.38.0
+plotly>=5.24.0
+pydantic>=2.9.0
+pyyaml>=6.0.2
+python-dotenv>=1.0.1
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+extruct>=0.17.0
+trafilatura>=1.12.2
+apify-client>=1.8.1
+sentence-transformers>=3.1.1
+rapidfuzz>=3.9.7
+langdetect>=1.0.9
+scikit-learn>=1.5.2
+pandas>=2.2.3
+numpy>=1.26.4
+pytest>=8.3.3

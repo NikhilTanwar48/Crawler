@@ -1,0 +1,181 @@
+profile:
+  name: "MSc Web & Data Science Student"
+  location: "Koblenz, Germany"
+  target_roles:
+    - "Data Analyst"
+    - "BI Analyst"
+    - "Data Scientist"
+    - "ML Engineer"
+    - "Data Engineer"
+  preferred_locations:
+    - "Germany"
+    - "Koblenz"
+    - "Cologne"
+    - "Frankfurt"
+    - "Düsseldorf"
+    - "Mainz"
+    - "Berlin"
+    - "Remote"
+  german_level: "B1"
+  english_fluent: true
+  my_skills:
+    - "Python"
+    - "SQL"
+    - "Pandas"
+    - "NumPy"
+    - "scikit-learn"
+    - "XGBoost"
+    - "TensorFlow"
+    - "PyTorch"
+    - "Power BI"
+    - "Databricks"
+    - "Git"
+    - "Streamlit"
+    - "Linux"
+
+budget:
+  max_budget_usd: 3.00
+  max_items_per_source: 50
+  cache_ttl_hours: 24
+  url_refetch_days: 7
+
+synonyms:
+  "data analyst":
+    - "Data Analyst"
+    - "Business Analyst"
+    - "BI Analyst"
+    - "Reporting Analyst"
+    - "Analytics Engineer"
+    - "Datenanalyst"
+    - "Junior Data Scientist"
+  "bi analyst":
+    - "BI Analyst"
+    - "Business Intelligence Analyst"
+    - "Power BI Developer"
+    - "Tableau Developer"
+    - "Reporting Analyst"
+    - "Data Analyst"
+  "data scientist":
+    - "Data Scientist"
+    - "Junior Data Scientist"
+    - "Applied Scientist"
+    - "ML Scientist"
+    - "Werkstudent Data Science"
+    - "Data Analyst"
+  "ml engineer":
+    - "ML Engineer"
+    - "Machine Learning Engineer"
+    - "AI Engineer"
+    - "MLOps Engineer"
+    - "Deep Learning Engineer"
+    - "Data Scientist"
+  "data engineer":
+    - "Data Engineer"
+    - "Analytics Engineer"
+    - "ETL Developer"
+    - "Big Data Engineer"
+    - "Cloud Data Engineer"
+    - "Databricks Engineer"
+  "werkstudent":
+    - "Werkstudent"
+    - "Working Student"
+    - "Studentische Hilfskraft"
+    - "Praktikum"
+    - "Intern"
+
+ats_hosts:
+  - "jobs.personio.de"
+  - "jobs.personio.com"
+  - "join.com"
+  - "softgarden.io"
+  - "boards.greenhouse.io"
+  - "jobs.lever.co"
+  - "recruitee.com"
+  - "careers.smartrecruiters.com"
+  - "myworkdayjobs.com"
+
+skills:
+  # Languages
+  Python: { category: "Languages", effort_weeks: 4, aliases: ["python", "python3"] }
+  SQL: { category: "Databases", effort_weeks: 3, aliases: ["sql", "t-sql", "pl/sql", "postgresql", "mysql", "sqlite", "mssql"] }
+  R: { category: "Languages", effort_weeks: 4, aliases: ["r-studio", "rstudio", "r programming"] }
+  Scala: { category: "Languages", effort_weeks: 6, aliases: ["scala"] }
+  Java: { category: "Languages", effort_weeks: 6, aliases: ["java"] }
+  Bash: { category: "Languages", effort_weeks: 2, aliases: ["bash", "shell", "zsh"] }
+
+  # Data & Analytics
+  Pandas: { category: "Data Science", effort_weeks: 2, aliases: ["pandas"] }
+  NumPy: { category: "Data Science", effort_weeks: 2, aliases: ["numpy"] }
+  Excel: { category: "BI & Analytics", effort_weeks: 2, aliases: ["excel", "ms excel", "vba"] }
+  "Power BI": { category: "BI & Analytics", effort_weeks: 3, aliases: ["power bi", "powerbi", "power-bi", "dax"] }
+  Tableau: { category: "BI & Analytics", effort_weeks: 3, aliases: ["tableau"] }
+  Looker: { category: "BI & Analytics", effort_weeks: 3, aliases: ["looker", "lookml"] }
+  Streamlit: { category: "BI & Analytics", effort_weeks: 1, aliases: ["streamlit"] }
+
+  # Data Engineering
+  dbt: { category: "Data Engineering", effort_weeks: 3, aliases: ["dbt", "dbt-core", "dbt cloud"] }
+  Airflow: { category: "Data Engineering", effort_weeks: 4, aliases: ["airflow", "apache airflow"] }
+  Spark: { category: "Data Engineering", effort_weeks: 5, aliases: ["spark", "pyspark", "apache spark"] }
+  Databricks: { category: "Data Engineering", effort_weeks: 3, aliases: ["databricks"] }
+  Snowflake: { category: "Databases", effort_weeks: 3, aliases: ["snowflake"] }
+  BigQuery: { category: "Databases", effort_weeks: 2, aliases: ["bigquery", "google bigquery"] }
+  Kafka: { category: "Data Engineering", effort_weeks: 5, aliases: ["kafka", "apache kafka"] }
+  ETL: { category: "Data Engineering", effort_weeks: 3, aliases: ["etl", "elt", "data pipeline", "data pipelines"] }
+
+  # Cloud
+  AWS: { category: "Cloud", effort_weeks: 4, aliases: ["aws", "amazon web services", "s3", "ec2", "lambda", "redshift"] }
+  Azure: { category: "Cloud", effort_weeks: 4, aliases: ["azure", "microsoft azure", "azure data factory", "synapse"] }
+  GCP: { category: "Cloud", effort_weeks: 4, aliases: ["gcp", "google cloud", "google cloud platform"] }
+
+  # ML / DL
+  "scikit-learn": { category: "ML & DL", effort_weeks: 3, aliases: ["scikit-learn", "sklearn"] }
+  XGBoost: { category: "ML & DL", effort_weeks: 2, aliases: ["xgboost", "lightgbm"] }
+  TensorFlow: { category: "ML & DL", effort_weeks: 5, aliases: ["tensorflow", "keras"] }
+  PyTorch: { category: "ML & DL", effort_weeks: 5, aliases: ["pytorch"] }
+  Statistics: { category: "Data Science", effort_weeks: 4, aliases: ["statistics", "statistik", "a/b testing", "hypothesis testing"] }
+
+  # MLOps & DevOps
+  Docker: { category: "MLOps", effort_weeks: 2, aliases: ["docker", "containers"] }
+  Kubernetes: { category: "MLOps", effort_weeks: 5, aliases: ["kubernetes", "k8s"] }
+  MLflow: { category: "MLOps", effort_weeks: 2, aliases: ["mlflow"] }
+  Git: { category: "DevOps & Tools", effort_weeks: 1, aliases: ["git", "github", "gitlab"] }
+  Linux: { category: "DevOps & Tools", effort_weeks: 2, aliases: ["linux", "ubuntu"] }
+  "CI/CD": { category: "MLOps", effort_weeks: 3, aliases: ["ci/cd", "github actions", "gitlab ci"] }
+  FastAPI: { category: "MLOps", effort_weeks: 2, aliases: ["fastapi"] }
+
+  # GenAI / LLM
+  LangChain: { category: "GenAI & LLM", effort_weeks: 2, aliases: ["langchain", "langgraph"] }
+  RAG: { category: "GenAI & LLM", effort_weeks: 3, aliases: ["rag", "retrieval-augmented generation", "vector database"] }
+  LLMs: { category: "GenAI & LLM", effort_weeks: 3, aliases: ["llm", "llms", "large language models", "openai", "huggingface"] }
+
+  # Soft Skills
+  Communication: { category: "Soft Skills", effort_weeks: 2, aliases: ["communication", "kommunikation", "stakeholder management"] }
+  Agile: { category: "Soft Skills", effort_weeks: 1, aliases: ["agile", "scrum", "kanban"] }
+
+german_phrases:
+  fluent:
+    - "fließend deutsch"
+    - "verhandlungssicher"
+    - "deutschkenntnisse auf muttersprachlichem niveau"
+    - "c1"
+    - "c2"
+    - "sehr gute deutschkenntnisse"
+  business:
+    - "gute deutschkenntnisse"
+    - "business fluent german"
+    - "b2"
+    - "deutsch in wort und schrift"
+  basic:
+    - "grundkenntnisse in deutsch"
+    - "basic german"
+    - "a2"
+    - "b1"
+    - "german is a plus"
+    - "deutsch von vorteil"
+  none_english_ok:
+    - "no german required"
+    - "english only"
+    - "english-speaking"
+    - "working language is english"
+    - "englisch als arbeitssprache"
+    - "keine deutschkenntnisse erforderlich"
